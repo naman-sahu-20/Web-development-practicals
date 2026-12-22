@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Namam Sahu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Namam Sahu</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <img src="profile.jpeg" alt="Portrait of Namam Sahu" class="profile-photo">
+        <div>
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Namam Sahu</h1>
+          <p class="subtitle">
+            Web Development Student learning HTML, CSS, and JavaScript to build
+            clean, responsive websites.
+          </p>
+          <div class="hero-actions">
+            <button type="button" id="greetBtn" class="btn btn-primary">Say Hello</button>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+          </div>
+          <p id="greetMessage" class="greet-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am currently studying <strong>B.Tech</strong> at
+        <strong>Rungta International Skills University</strong>. I enjoy turning ideas into simple,
+        accessible web pages and improving my coding skills every semester
+        through practical labs and mini projects.
+      </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section alt-bg">
+      <h2>Education</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>B.Tech</h3>
+          <p class="meta">Rungta International Skills University &bull; 2026 – Present</p>
+          <p>Studying programming fundamentals, data structures, databases, and web development.</p>
+        </article>
+        <article class="card">
+          <h3>D.A.V PS (12th)</h3>
+          <p class="meta">D.A.V Public School &bull; 2026</p>
+          <p>Completed with focus on Physics, Chemistry, Mathematics, and Computer Science.</p>
+        </article>
+        <article class="card">
+          <h3>D.A.V PS (10th)</h3>
+          <p class="meta">D.A.V Public School &bull; 2024</p>
+          <p>Built a strong foundation in mathematics, science, and logical reasoning.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Responsive Layout</li>
+        <li>Git &amp; GitHub</li>
+        <li>VS Code</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section alt-bg">
+      <h2>Projects</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Personal Introduction Page</h3>
+          <p>A clean HTML profile page showcasing education, hobbies, photo, and social links.</p>
+          <span class="badge">HTML</span>
+        </article>
+        <article class="card">
+          <h3>Student Registration Form</h3>
+          <p>An HTML registration form with validation, radio options, dropdown menu, and student table.</p>
+          <span class="badge">HTML</span>
+        </article>
+        <article class="card">
+          <h3>College Webpage</h3>
+          <p>A styled college homepage featuring navigation hover effects, course boxes, and custom typography.</p>
+          <span class="badge">HTML &amp; CSS</span>
+        </article>
+        <article class="card">
+          <h3>Simple Calculator</h3>
+          <p>An interactive calculator supporting addition, subtraction, multiplication, and division.</p>
+          <span class="badge">JavaScript</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:your.email@example.com">naman.sahu.sahu@rungta.org</a> |
+        GitHub: <a href="https://github.com/naman-sahu-20" target="_blank" rel="noopener noreferrer">github.com/naman-sahu-20</a> |
+
+      </p>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="contactName">Name</label>
+          <input type="text" id="contactName" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="4" placeholder="Write a short message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Full Name. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
